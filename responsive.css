@@ -1,0 +1,78 @@
+li{
+    display: inline;
+    margin-right: 20px;
+    font-size: 20px;
+    top: 12px;
+    position: relative;
+}
+nav{
+    display: flex;
+    justify-content:space-between;
+}
+img{
+    max-width: 100%;
+    height: 100px;
+}
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+p{
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    right: 350px;
+    top: 12px;
+    position: relative;
+}
+.sub{
+   
+    background-color: aliceblue;
+    background-image: url('https://i.pinimg.com/1200x/47/ca/45/47ca45247604e4cbb542882ba763e139.jpg');
+    cursor: pointer;
+    text-align: center; 
+}
+.side1{
+    margin-top:  150px;
+    padding: 30px;
+}
+button{
+    height: 15%;
+    width: 40%;
+    background-color: bisque;
+    border-radius: 8px;
+    border: none;
+}
+.main2{
+    background-color: rgb(101, 89, 89);
+    justify-content: center;
+    display: flex;
+}
+.main{
+    display: flex;
+    position: relative;
+}
+.about-section {
+     gap: 40px;
+      padding: 60px;
+      flex-wrap: wrap;
+         display: flex;
+    align-items: center;
+}
+
+.textofabout {
+
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+
+}
+
+.imageofabout {
+  flex: 1 1 300px;
+}
+
+.imageofabout img {
+  max-width: 600px;
+  height: 90%;
+
+}

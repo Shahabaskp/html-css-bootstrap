@@ -1,0 +1,48 @@
+.container-fluid
+    {
+        background-color:rgb(3, 144, 245);
+        gap: 150px;
+    }
+    a{
+        background-color:primary;
+        color: white;
+    }
+    .main{
+        background-color: rgb(239, 1, 1);
+        display: flex;
+        padding: 20px;
+        justify-content: space-evenly;
+      align-items: center;
+        background-color: rgb(3, 144, 245);
+        height: 300px;
+        color: white;
+        position: relative;
+        bottom: 7.7px;
+    }
+    .main img{
+        width:500px;
+        height: 250px;
+    }
+    .main button{
+        background-color: white;
+        color: black;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .main h1{
+        font-size: 40px;
+        font-weight: normal;
+        margin: 10px 0;
+        color: white;
+    }
+   .main2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   }
+   .main2 img{
+    width:500px;
+    height: 300px;
+   }

@@ -1,0 +1,24 @@
+li {
+    display: inline;
+    margin-right: 20px;
+    font-size: 20px;
+    color:rgb(255, 255, 255);
+    font-family: 'Times New Roman', Times, serif;
+    align-items: center;
+    padding: 40px;
+    text-decoration: none;
+}
+.navbar {
+    background-color:rgb(11, 122, 9);
+    padding: 6px 15px;
+    justify-items: center;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+body {
+    background-image: url(https://i.pinimg.com/736x/95/a0/35/95a035f838d383e73d0f3617d38cf801.jpg);
+    margin: 0;
+    padding: 0;
+}

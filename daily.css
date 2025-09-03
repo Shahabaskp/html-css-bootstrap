@@ -1,0 +1,162 @@
+:root {
+    --main-color: #04034E;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #00011A;
+    color: white;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.main-div {
+    position: relative;
+    top: 180px;
+    left: 300px;
+}
+.profile {
+    position: absolute;
+    width: 200px;
+    height: 250px;
+    padding: 15px;
+    background-color: #3458f9;
+    border-radius: 14px;
+    z-index: 1;
+}
+.sub-profile {
+    position: absolute;
+    width: 200px;
+    height: 250px;
+    background-color: var(--main-color);
+    border-radius: 9px;
+    top: 125px;
+}
+.card-2 {
+    position: absolute;
+    width: 200px;
+    height: 175px;
+    background-color: #F7893A;
+    border-radius: 14px;
+    margin-left: 250px;
+}
+.sub-card-2 {
+    position: absolute;
+    width: 200px;
+    height: 125px;
+    background-color: var(--main-color);
+    border-radius: 9px;
+    top: 50px;
+    margin-left: 250px;
+    z-index: 1;
+}
+.card-3 {
+    position: absolute;
+    width: 200px;
+    height: 175px;
+    background-color: #27A3D6;
+    border-radius: 14px;
+    margin-left: 500px;
+}
+.sub-card-3 {
+    position: absolute;
+    width: 200px;
+    height: 125px;
+    background-color: var(--main-color);
+    border-radius: 9px;
+    top: 50px;
+    margin-left: 500px;
+    z-index: 1;
+}
+.card-4 {
+    position: absolute;
+    width: 200px;
+    height: 175px;
+    background-color: #F81F31;
+    border-radius: 14px;
+    margin-left: 750px;
+}
+.sub-card-4 {
+    position: absolute;
+    width: 200px;
+    height: 125px;
+    background-color: var(--main-color);
+    border-radius: 9px;
+    top: 50px;
+    margin-left: 750px;
+    z-index: 1;
+}
+.card-5 {
+    position: absolute;
+    width: 200px;
+    height: 175px;
+    background-color: #28E53E;
+    border-radius: 14px;
+    margin-left: 250px;
+    top: 200px;
+}
+.sub-card-5 {
+    position: absolute;
+    width: 200px;
+    height: 125px;
+    background-color: var(--main-color);
+    border-radius: 9px;
+    top: 250px;
+    margin-left: 250px;
+    z-index: 1;
+}
+.card-6 {
+    position: absolute;
+    width: 200px;
+    height: 175px;
+    background-color: #7A0BCF;
+    border-radius: 14px;
+    margin-left: 500px;
+    top: 200px;
+}
+.sub-card-6 {
+    position: absolute;
+    width: 200px;
+    height: 125px;
+    background-color: var(--main-color);
+    border-radius: 9px;
+    top: 250px;
+    margin-left: 500px;
+    z-index: 1;
+}
+.card-7 {
+    position: absolute;
+    width: 200px;
+    height: 175px;
+    background-color: #FBF82E;
+    border-radius: 14px;
+    margin-left: 750px;
+    top: 200px;
+}
+.sub-card-7 {
+    position: absolute;
+    width: 200px;
+    height: 125px;
+    background-color: var(--main-color);
+    border-radius: 9px;
+    top: 250px;
+    margin-left: 750px;
+    z-index: 1;
+}
+
+.profile img {
+    height: 50px;
+}
+.sub-profile ul {
+    margin-top: 150px;
+    margin-left: 15px;
+    list-style: none;
+    line-height: 1.7;
+}
+.sub-profile ul li {
+    color: #494B87;
+}
+.sub-profile ul li:hover {
+    color: white;
+}
